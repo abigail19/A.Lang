@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phrotein Design | Kid-Friendly Interior Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        :root {
+            --pnw-forest: #2D3E2E;
+            --pnw-earth: #8C6D5E;
+            --pnw-sage: #98A087;
+            --pnw-sky: #D4E0E7;
+            --pnw-white: #F8F7F4;
+            --accent: #4A6C6F;
+        }
+
+        body {
+            background-color: var(--pnw-white);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .hero {
+            height: 520px;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('./images/your-image.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .section-title {
+            color: var(--pnw-forest);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--pnw-sage);
+            padding-left: 12px;
+        }
+
+        .single-gallery {
+            margin: 3rem 0;
+        }
+        .single-gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        }
+
+        .highlight {
+            background-color: var(--pnw-sky);
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .highlight h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .contact-bar {
+            background-color: var(--pnw-earth);
+            color: white;
+            text-align: center;
+            padding: 1.2rem;
+            font-size: 1.1rem;
+        }
+
+        .newsletter {
+            background-color: var(--pnw-forest);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .newsletter input {
+            padding: 12px 20px;
+            width: 320px;
+            max-width: 100%;
+            border: none;
+            border-radius: 4px;
+            margin-right: 8px;
+            margin-bottom: 10px;
+        }
+
+        .newsletter button {
+            padding: 12px 24px;
+            background-color: var(--pnw-sage);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .newsletter button:hover {
+            background-color: var(--accent);
+        }
+
+        footer {
+            background-color: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        a {
+            color: var(--pnw-sky);
+        }
+    .single-gallery img{display:block;max-width:100%;height:auto;margin:0 auto}
+</style>
+</head>
+<body>
+    <!-- Hero Banner -->
+    <div class="hero">
+        <div>
+            <h1>Kid-Friendly Interior Design</h1>
+            <p>Spaces Designed for Growth, Play and Imagination</p>
+        </div>
+    </div>
+
+    <div class="contact-bar">
+        Contact Us Today: <strong>206-608-0001</strong>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">Design Concept</h2>
+        <p>A kid-friendly interior design creates an inspiring environment that sparks creativity and new ideas. We craft safe, warm and functional spaces where children can explore, learn and play freely.</p>
+
+        <!-- Main Display Image -->
+        <div class="single-gallery">
+            <img src="./images/playroom.png" alt="Kid Friendly Living Space">
+        </div>
+
+        <div class="highlight">
+            <h2>Design Philosophy</h2>
+            <p>Every detail balances safety, aesthetics and practicality. Natural light, gentle textures and flexible layouts support children’s development while blending seamlessly with your home style.</p>
+        </div>
+
+        <h2 class="section-title">Project Features</h2>
+        <p>Child-safe materials, accessible storage, multi-purpose activity zones, and a calm Pacific Northwest natural tone create a comfortable home suitable for both adults and kids.</p>
+    </div>
+
+    <!-- Newsletter Area -->
+    <div class="newsletter">
+        <h2>Stay Inspired</h2>
+        <p>Sign up to receive our latest kid-friendly interior design cases and tips.</p><br>
+        <form>
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>Phrotein Design | Pacific Northwest Interior Design | Phone: 206-608-0001</p>
+    </footer>
+</body>
+</html>
